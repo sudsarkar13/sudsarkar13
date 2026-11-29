@@ -15,9 +15,26 @@
 
 I build software that runs on your own machine, and the tooling that makes developers' lives easier: desktop apps with **Tauri and Rust**, web apps with **Next.js and TypeScript**, and automation for **Linux** and AI coding workflows.
 
-- 🏢 Building at [**PatentProtector.ai**](https://www.patentprotector.ai)
+- 🤖 Building AI core engines and automation
 - 🏥 Also contributed to the [Dr. Reach](https://github.com/OrgDrReach) healthcare platform
 - 📍 Cuttack, Odisha, India
+
+## 🤖 AI experience
+
+I work on the engine behind AI features: the part that takes a task, runs models on it and returns a usable result with as little manual work as possible.
+
+**What I work on**
+
+- **Core AI engines:** building the engine that carries out multi-step tasks
+- **Models:** running models and shaping the architecture around them
+- **AI automation:** pipelines that perform tasks automatically
+- **System performance:** making the engine and the system around it perform better
+
+**What I have built with AI**
+
+- **Patent intelligence:** automated patent search, patentability reports, patent drafting, claim identification and plagiarism checks
+- **Local AI:** offline speech transcription, and a local model inference server with an OpenAI-compatible API
+- **Developer tooling:** an MCP server for AI assistants, AI-written commit messages and automated video production
 
 ## 🚀 Featured projects
 
