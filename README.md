@@ -1,44 +1,135 @@
+<div align="center">
 
+<img src="assets/banner.svg" width="100%" alt="Sudeepta Sarkar: desktop apps, developer tools, Linux and web">
 
-![SVG Banners](https://svg-banners.vercel.app/api?type=origin&text1=Sudeepta%20Sarkar%20🤠&text2=💖%20A%20Passionate%20Web%20Developer%20and%20UI/UX%20designer&width=900&height=400)
+<br>
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-sudeeptasarkar.in-58a6ff?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sudeeptasarkar.in)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/sudeepta-sarkar)
+[![Email](https://img.shields.io/badge/Email-Say_hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sudsarkar13@gmail.com)
+[![Followers](https://img.shields.io/github/followers/sudsarkar13?style=for-the-badge&logo=github&label=Follow&color=24292f)](https://github.com/sudsarkar13)
 
-![Profile Views](https://visitor-badge.laobi.icu/badge?page_id=page.id) ![GitHub followers](https://img.shields.io/github/followers/sudsarkar13) 
+</div>
 
+## 👋 About me
 
+I build software that runs on your own machine, and the tooling that makes developers' lives easier: desktop apps with **Tauri and Rust**, web apps with **Next.js and TypeScript**, and automation for **Linux** and AI coding workflows.
 
-<p align="left"> <img width="900" height="110" src="https://readme-jokes.vercel.app/api" alt ="tr"/> </p>
+- 🏢 Building at [**PatentProtector.ai**](https://www.patentprotector.ai)
+- 🏥 Also contributed to the [Dr. Reach](https://github.com/OrgDrReach) healthcare platform
+- 📍 Cuttack, Odisha, India
 
+## 🚀 Featured projects
 
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<p align="left"> <img height="auto" src="https://github-profile-trophy.vercel.app/?username=sudsarkar13&theme=matrix&column=6&no-frame=false&no-bg=false&margin-w=19&margin-h=19" alt="image" /> </p>
+### 🎙️ [Loudio](https://github.com/sudsarkar13/loudio)
+Offline transcription studio for audio files and microphone recordings. Runs locally, for macOS and Ubuntu.
 
-- Designed grub for Lenovo users: [Lenovo dark grub 4k for ubuntu](https://github.com/sudsarkar13/Lenovo-dark-grub-4k-ubuntu)
+`Tauri` `Next.js` `Rust` `whisper.cpp`
 
-- Created a shellscript tool for users to easily setup and automate their setup experience with few powerful tools: [Ultimate Ubuntu Setup for Web Developers](https://github.com/sudsarkar13/Ultimate-Ubuntu-Setup-for-Web-Developers)
+[![Release](https://img.shields.io/github/v/release/sudsarkar13/loudio?color=58a6ff)](https://github.com/sudsarkar13/loudio/releases/latest)
+![License](https://img.shields.io/github/license/sudsarkar13/loudio)
 
-- It's where I showcase my experience, knowledge and skills: [Personal Portfolio](https://portfolio-sudeeptasarkar.vercel.app)
+</td>
+<td width="50%" valign="top">
 
-- Currenly Working as SDE Intern in Dreach - Health Unity Solutions: [UI/UX Developer]()
+### 🧳 [TourLedger](https://github.com/sudsarkar13/tourledger)
+Tracks what each trip cost, what your company still owes you and what your loans are doing. Syncs between your own devices, no account needed.
 
-- 🌱 I’m currently learning **Reactjs & Nextjs**
+`Rust` `Tauri` `macOS · Windows · Linux · Android`
 
-- 😂 Fun Fact **Bats are the only mammal that can actually fly.**
+[![Release](https://img.shields.io/github/v/release/sudsarkar13/tourledger?color=58a6ff)](https://github.com/sudsarkar13/tourledger/releases/latest)
+![License](https://img.shields.io/github/license/sudsarkar13/tourledger)
 
-- 📫 How to reach me **sudsarkar13@gmail.com**
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-<h3 align="left">Connect with me:</h3> <p align="left"> <a href="https://github.com/sudsarkar13" target="blank"><img align="center" src=https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg alt="profile-radme-generator" height="30" width="40" /></a> <a href="https://fb.com/sudeepta.sarkar.589" target="blank"><img align="center" src=https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg alt="profile-radme-generator" height="30" width="40" /></a> <a href="https://instagram.com/sudee.ptasofficial" target="blank"><img align="center" src=https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg alt="profile-radme-generator" height="30" width="40" /></a> </p>
+### 🎬 [Video Studio](https://github.com/sudsarkar13/video-studio)
+A Claude Code plugin that makes product demos, blog-to-video, shorts and slideshows with open-source voices, generated music and captions. Tested on macOS.
 
-<h3 align="left">Languages and Tools:</h3> <p align="left"> <a href=https://www.w3.org/html/ target="_blank" rel="noreferrer"> <img src=https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg alt="android" width="40" height="40"/> </a> <a href=https://developer.mozilla.org/en-US/docs/Web/JavaScript target="_blank" rel="noreferrer"> <img src=https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg alt="android" width="40" height="40"/> </a> <a href=https://www.linux.org/ target="_blank" rel="noreferrer"> <img src=https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg alt="android" width="40" height="40"/> </a> <a href=https://nodejs.org target="_blank" rel="noreferrer"> <img src=https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg alt="android" width="40" height="40"/> </a> <a href=https://www.python.org target="_blank" rel="noreferrer"> <img src=https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg alt="android" width="40" height="40"/> </a> <a href=https://reactjs.org/ target="_blank" rel="noreferrer"> <img src=https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg alt="android" width="40" height="40"/> </a> <a href=https://www.typescriptlang.org/ target="_blank" rel="noreferrer"> <img src=https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg alt="android" width="40" height="40"/> </a> </p>
+`JavaScript` `Claude Code plugin`
 
+![License](https://img.shields.io/github/license/sudsarkar13/video-studio)
 
+</td>
+<td width="50%" valign="top">
 
-<img align="left" height="auto" width={300} src="https://github-readme-stats.vercel.app/api?username=sudsarkar13&show_icons=true&theme=dark&locale=en&hide_border=false" alt="profile-radme-generator" />
+### 🧹 [Xclense](https://github.com/sudsarkar13/xclense) · alpha
+A macOS utility to clean up redundant caches, understand RAM pressure and manage running processes.
 
+`Rust` `Tauri` `Next.js`
 
+[![Release](https://img.shields.io/github/v/release/sudsarkar13/xclense?include_prereleases&color=a371f7)](https://github.com/sudsarkar13/xclense/releases)
 
-<img align="left" height="auto" width={300} src="https://github-readme-streak-stats.herokuapp.com/?user=sudsarkar13&theme=dark&mode=weekly&hide_border=false&locale=en" alt="profile-radme-generator" />
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
+### 🐧 [Ultimate Ubuntu Setup](https://github.com/sudsarkar13/Ultimate-Ubuntu-Setup-for-Web-Developers)
+Setup scripts and guides that ease the move to Ubuntu for web developers: Flatpak, Docker, Node.js via nvm, Git, Chrome, backups and more.
 
+`Shell` `Ubuntu`
 
-<img align="left" height="auto" width={300} src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudsarkar13&theme=dark&hide_border=false" alt="profile-radme-generator" />
+[![Release](https://img.shields.io/github/v/release/sudsarkar13/Ultimate-Ubuntu-Setup-for-Web-Developers?color=58a6ff)](https://github.com/sudsarkar13/Ultimate-Ubuntu-Setup-for-Web-Developers/releases/latest)
+![Stars](https://img.shields.io/github/stars/sudsarkar13/Ultimate-Ubuntu-Setup-for-Web-Developers?color=e3b341)
+
+</td>
+<td width="50%" valign="top">
+
+### 💨 [VaporRAM](https://github.com/sudsarkar13/vapor-ram) · research
+Local inference server, CLI and dashboard for Gemma 4 E4B with an OpenAI-compatible API. The low-RAM streaming goal is still open research.
+
+`Python` `C` `llama.cpp`
+
+[![PyPI](https://img.shields.io/pypi/v/vapor-ram?color=58a6ff)](https://pypi.org/project/vapor-ram/)
+[![Docs](https://img.shields.io/badge/docs-online-3fb950)](https://sudsarkar13.github.io/vapor-ram/)
+
+</td>
+</tr>
+</table>
+
+## 🧰 Developer tools and packages
+
+| Project | What it does | Get it |
+| :-- | :-- | :-- |
+| [**Claude Auto Commit**](https://github.com/sudsarkar13/claude-autocommit) | Conventional Commit messages written by Claude from your staged changes | [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=sudsarkar13.claude-autocommit) |
+| [**Deno MCP**](https://github.com/sudsarkar13/deno-mcp) | MCP server that gives AI assistants access to the Deno toolchain | [![npm](https://img.shields.io/npm/v/@sudsarkar13/deno-mcp?label=npm)](https://www.npmjs.com/package/@sudsarkar13/deno-mcp) |
+| [**n8n Supabase node**](https://github.com/sudsarkar13/n8n-nodes-supabase) | n8n community node for Supabase database and storage operations | [![npm](https://img.shields.io/npm/v/n8n-nodes-supabase?label=npm)](https://www.npmjs.com/package/n8n-nodes-supabase) |
+| [**fix-peer-deps**](https://github.com/sudsarkar13/packages/tree/main/fix-peer-deps) | CLI that analyzes and fixes peer dependency conflicts | [![npm](https://img.shields.io/npm/v/fix-peer-deps?label=npm)](https://www.npmjs.com/package/fix-peer-deps) |
+| [**create-next-shadcn**](https://github.com/sudsarkar13/starter-apps) | Scaffolds a Next.js project with shadcn/ui ready to go | [![npm](https://img.shields.io/npm/v/create-next-shadcn?label=npm)](https://www.npmjs.com/package/create-next-shadcn) |
+
+## 🖥️ More for Linux users
+
+- [**WhatsApp Desktop Client**](https://github.com/sudsarkar13/whatsapp-desktop-client): unofficial client, packaged as AppImage, deb, rpm and snap
+- [**Lenovo Dark GRUB 4K**](https://github.com/sudsarkar13/Lenovo-dark-grub-4k-ubuntu): a GRUB theme for Lenovo machines
+
+## 🛠️ Tech I work with
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=ts,js,rust,py,bash,react,nextjs,nodejs,tailwind,tauri,electron,supabase,docker,linux,ubuntu,githubactions&perline=8" alt="TypeScript, JavaScript, Rust, Python, Bash, React, Next.js, Node.js, Tailwind CSS, Tauri, Electron, Supabase, Docker, Linux, Ubuntu, GitHub Actions">
+
+</div>
+
+## 📊 GitHub activity
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=sudsarkar13&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&disable_animations=true" alt="GitHub statistics for sudsarkar13">
+<img height="180" src="https://streak-stats.demolab.com/?user=sudsarkar13&theme=github-dark-blue&hide_border=true&disable_animations=true" alt="GitHub contribution streak for sudsarkar13">
+
+</div>
+
+---
+
+<div align="center">
+
+**Found something useful?** Star it, open an issue or send a pull request. Feedback is welcome.
+
+</div>
